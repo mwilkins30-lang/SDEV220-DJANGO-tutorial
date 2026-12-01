@@ -1,0 +1,17 @@
+<html>
+    <head>
+        <title>Django Girls Blog</title>
+    </head>
+    <body>
+        <h1>My Django Blog</h1>
+
+        {% for post in posts %}
+            <div>
+                <h2>{{ post.title }}</h2>
+                <p>{{ post.text }}</p>
+                <p>Published: {{ post.published_date }}</p>
+            </div>
+        {% endfor %}
+
+    </body>
+</html>
